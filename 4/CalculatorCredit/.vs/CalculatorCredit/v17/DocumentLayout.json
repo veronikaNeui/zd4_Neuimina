@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|c:\\users\\nika\\desktop\\\u0432\\\u0443\u043F.01.02\\4\\calculatorcredit\\calculatorcredit\\calculatorcredit\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|solutionrelative:calculatorcredit\\calculatorcredit\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|c:\\users\\nika\\desktop\\\u0432\\\u0443\u043F.01.02\\4\\calculatorcredit\\calculatorcredit\\calculatorcredit\\ratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|solutionrelative:calculatorcredit\\calculatorcredit\\ratespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|c:\\users\\nika\\desktop\\\u0432\\\u0443\u043F.01.02\\4\\calculatorcredit\\calculatorcredit\\calculatorcredit\\calculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|solutionrelative:calculatorcredit\\calculatorcredit\\calculatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|c:\\users\\nika\\desktop\\\u0432\\\u0443\u043F.01.02\\4\\calculatorcredit\\calculatorcredit\\calculatorcredit\\calculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|solutionrelative:calculatorcredit\\calculatorcredit\\calculatorpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|c:\\users\\nika\\desktop\\\u0432\\\u0443\u043F.01.02\\4\\calculatorcredit\\calculatorcredit\\calculatorcredit\\ratespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{14DB4042-EB6F-4C9A-9A91-990CD154FBD2}|CalculatorCredit\\CalculatorCredit\\CalculatorCredit.csproj|solutionrelative:calculatorcredit\\calculatorcredit\\ratespage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CalculatorCredit\\CalculatorCredit\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\App.xaml.cs",
+              "RelativeToolTip": "CalculatorCredit\\CalculatorCredit\\App.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:51:19.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RatesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\RatesPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalculatorCredit\\CalculatorCredit\\RatesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\RatesPage.xaml.cs",
+              "RelativeToolTip": "CalculatorCredit\\CalculatorCredit\\RatesPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:50:44.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RatesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\RatesPage.xaml",
+              "RelativeDocumentMoniker": "CalculatorCredit\\CalculatorCredit\\RatesPage.xaml",
+              "ToolTip": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\RatesPage.xaml",
+              "RelativeToolTip": "CalculatorCredit\\CalculatorCredit\\RatesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T07:48:11.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalculatorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml.cs",
+              "RelativeToolTip": "CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwGcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T07:49:44.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalculatorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml",
+              "RelativeDocumentMoniker": "CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml",
+              "ToolTip": "C:\\Users\\Nika\\Desktop\\\u0412\\\u0423\u041F.01.02\\4\\CalculatorCredit\\CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml",
+              "RelativeToolTip": "CalculatorCredit\\CalculatorCredit\\CalculatorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T07:47:47.884Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

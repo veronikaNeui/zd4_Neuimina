@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CalculatorCredit.RatesPage"
+             Padding="20">
+    <StackLayout Spacing="20">
+        <Label Text="Центробанк РФ:" />
+        <StackLayout Spacing="10">
+            <Label Text="USD   80.000" FontAttributes="Bold" FontSize="Medium" />
+            <Label Text="EUR   86.000" FontAttributes="Bold" FontSize="Medium" />
+        </StackLayout>
+        <StackLayout Spacing="5" Margin="0,20,0,0">
+            <Label Text="Текущая дата:" TextDecorations="Underline" />
+            <DatePicker x:Name="CurrencyDatePicker" Format="dd/MM/yyyy" />
+        </StackLayout>
+    </StackLayout>
+</ContentPage>
